@@ -1,0 +1,7 @@
+/src/.idea/*
+/src/.venv/*
+__pycache__/
+/src/backend/database.db
+/src/resources/thumbnails/*
+/src/resources/Received Photos/*
+/src/backend/settings.json
